@@ -18,14 +18,49 @@ public class ExemploControle {
 
         System.out.println("\n #### CONDICIONAIS IF, ELSE E ELSE IF ####");
         int hora = gerador.nextInt(0, 24);
-        System.out.println("Valor de hora: " + hora);
+        System.out.println("Horario: " + hora + "h");
 
         if (hora < 12) {
             System.out.println("Bom dia!");
         } else if (hora < 18) {
             System.out.println("Boa tarde!");
         } else {
-            System.out.println("Boa noite!");
+           System.out.println("Boa noite!");
+        }
+
+        System.out.println("\n #### OPERADORES DE COMPARAÇÃO ####");
+
+        int numeroA = 10;
+        int numeroB = 20;
+        System.out.println("Número A: " + numeroA);
+        System.out.println("Número B: " + numeroB);
+
+        System.out.println("numeroA == numeroB: " + (numeroA == numeroB));
+        System.out.println("numeroA != numeroB: " + (numeroA != numeroB));
+        System.out.println("numeroA > numeroB: " + (numeroA > numeroB));
+        System.out.println("numeroA >= numeroB: " + (numeroA >= numeroB));
+        System.out.println("numeroA < numeroB: " + (numeroA < numeroB));
+        System.out.println("numeroA <= numeroB: " + (numeroA <= numeroB));
+
+        boolean condicao = gerador.nextBoolean();
+
+        if (condicao) {
+            System.out.println("condição é: " + condicao);
+        } else {
+            System.out.println("condição é: " + condicao);
+        }
+
+        System.out.println("\n #### OPERADORES LOGICOS ####");
+
+        boolean temDinheiro = gerador.nextBoolean();
+        boolean temTempo = gerador.nextBoolean();
+        System.out.println("Valor de temDinheiro: " + temDinheiro);
+        System.out.println("Valor de temTempo: " + temTempo);
+
+        if (temDinheiro && temTempo) {
+            System.out.println("Pode viajar!");
+        } else {
+            System.out.println("Não pode viajar!");
         }
     }
 }
