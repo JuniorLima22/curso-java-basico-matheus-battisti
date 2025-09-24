@@ -25,7 +25,7 @@ public class ExemploControle {
         } else if (hora < 18) {
             System.out.println("Boa tarde!");
         } else {
-           System.out.println("Boa noite!");
+            System.out.println("Boa noite!");
         }
 
         System.out.println("\n #### OPERADORES DE COMPARAÇÃO ####");
@@ -61,6 +61,21 @@ public class ExemploControle {
             System.out.println("Pode viajar!");
         } else {
             System.out.println("Não pode viajar!");
+        }
+
+        System.out.println("\n #### LAÇOS DE REPETIÇÃO - LOOPS ####");
+
+        int contador = 0;
+        
+        System.out.println("-- LOOP WHILE --");
+        while (contador <= 5) {
+            System.out.println("Contador While: " + contador);
+            contador++;
+        }
+
+        System.out.println("-- LOOP FOR --");
+        for (int i = 0; i <= 7; i++) {
+            System.out.println("Contador For: " + i);
         }
     }
 }
