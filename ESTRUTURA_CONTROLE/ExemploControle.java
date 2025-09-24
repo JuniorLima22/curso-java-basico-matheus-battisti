@@ -66,7 +66,7 @@ public class ExemploControle {
         System.out.println("\n #### LAÇOS DE REPETIÇÃO - LOOPS ####");
 
         int contador = 0;
-        
+
         System.out.println("-- LOOP WHILE --");
         while (contador <= 5) {
             System.out.println("Contador While: " + contador);
@@ -77,5 +77,28 @@ public class ExemploControle {
         for (int i = 0; i <= 7; i++) {
             System.out.println("Contador For: " + i);
         }
+
+        System.out.println("\n #### LAÇOS DE REPETIÇÃO - EXERCÍCIOS ####");
+
+        System.out.println("-- EXERCÍCIO 1 - SOMAR PARES E IMPARES --");
+        int[] numeros = { 1, 2, 3, 4, 5, 6, 7, 8, 9 };
+        int somarPar = 0;
+        int somarImpar = 0;
+
+        for (int num : numeros) {
+            if (num % 2 == 0) {
+                somarPar += num;
+            } else {
+                somarImpar += num;
+            }
+
+            // Identificar numero multiplo de 3
+            if (num % 3 == 0) {
+                System.out.println("O número " + num + " é multiplo de 3.");
+            }
+        }
+
+        System.out.println("Soma dos pares: " + somarPar);
+        System.out.println("Soma dos impares: " + somarImpar);
     }
 }
